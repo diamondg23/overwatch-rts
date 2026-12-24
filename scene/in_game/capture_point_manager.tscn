@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://kn1cl4ova4c4"]
+
+[ext_resource type="Script" uid="uid://dm3rai3ivr5pj" path="res://scripts/world/capture_point_manager.gd" id="1_yml0y"]
+
+[node name="CapturePointManager" type="Node2D" unique_id=742274829]
+script = ExtResource("1_yml0y")

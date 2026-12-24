@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bsr0n27gp455k"]
+
+[ext_resource type="Script" uid="uid://5aswytg2t1my" path="res://scripts/world/vision_controller.gd" id="1_wacbb"]
+
+[node name="VisionController" type="Node" unique_id=1875109338]
+script = ExtResource("1_wacbb")

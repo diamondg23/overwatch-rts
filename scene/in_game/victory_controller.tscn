@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d2p247hchvvcp"]
+
+[ext_resource type="Script" uid="uid://cs7s1f1p1efb5" path="res://scripts/core/victory_controller.gd" id="1_43cci"]
+
+[node name="VictoryController" type="Node2D" unique_id=363823928]
+script = ExtResource("1_43cci")

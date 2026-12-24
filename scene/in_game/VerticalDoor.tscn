@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://uh5i6td8rttd"]
+
+[ext_resource type="Script" uid="uid://dy5gnw86608lp" path="res://scripts/world/door.gd" id="1_48gcv"]
+[ext_resource type="Texture2D" uid="uid://bbiclsp46w8qm" path="res://images/154_Game.Assets.Data_VerticalDoor.png" id="2_r4h0r"]
+
+[node name="Door" type="Node2D" unique_id=1436914259]
+script = ExtResource("1_48gcv")
+sprite_sheet = ExtResource("2_r4h0r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=376880319]
+texture_filter = 1

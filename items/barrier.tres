@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dyf2dogeqh24r"]
+
+[ext_resource type="Script" uid="uid://gbongswpwrob" path="res://scripts/item/ItemData.gd" id="1_8v6e7"]
+
+[resource]
+script = ExtResource("1_8v6e7")
+display_name = "barrier"
+cost = 100
+target_mode = 1
+description = "a soldier becomes invincible temporarily"
+duration_seconds = 5.0
+metadata/_custom_type_script = "uid://gbongswpwrob"

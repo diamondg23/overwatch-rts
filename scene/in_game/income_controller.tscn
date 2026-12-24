@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bn8di3yf14u1p"]
+
+[ext_resource type="Script" uid="uid://b1hr3otunajqh" path="res://scripts/player/income_controller.gd" id="1_6kpf2"]
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_6kpf2"]
+properties/0/path = NodePath(".:curr_credits")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:income_per_cycle")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+
+[node name="IncomeController" type="Node2D" unique_id=1112934189]
+script = ExtResource("1_6kpf2")
+
+[node name="Timer" type="Timer" parent="." unique_id=1124109664]
+wait_time = 5.0
+autostart = true
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=1919461998]
+replication_config = SubResource("SceneReplicationConfig_6kpf2")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

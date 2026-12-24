@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dtv7bcrk2smd0"]
+
+[ext_resource type="Script" uid="uid://c2jb3aly42adx" path="res://scripts/player/troop_controller.gd" id="1_1m5nl"]
+[ext_resource type="PackedScene" uid="uid://bdto4y1p1rd7g" path="res://scene/in_game/Rifleman.tscn" id="2_sil6h"]
+[ext_resource type="PackedScene" uid="uid://d0i07dqnaho78" path="res://scene/in_game/shotgunner.tscn" id="3_dq1k6"]
+[ext_resource type="PackedScene" uid="uid://bn8di3yf14u1p" path="res://scene/in_game/income_controller.tscn" id="3_kqu1o"]
+[ext_resource type="PackedScene" uid="uid://u5r320eqjgmu" path="res://scene/in_game/player_ui.tscn" id="4_3cjdv"]
+[ext_resource type="PackedScene" uid="uid://bxlboki1f283k" path="res://scene/in_game/flame_thrower.tscn" id="4_mo6s2"]
+[ext_resource type="PackedScene" uid="uid://bo578qu4oww1p" path="res://scene/in_game/item controller.tscn" id="5_0i814"]
+[ext_resource type="PackedScene" uid="uid://c28w8mppc1eq5" path="res://scene/in_game/movement_controller.tscn" id="6_bq7ir"]
+[ext_resource type="PackedScene" uid="uid://b50hunwnjh5e6" path="res://scene/in_game/unit_production_controller.tscn" id="7_kqu1o"]
+
+[node name="PlayerController" type="Node2D" unique_id=1569372498]
+script = ExtResource("1_1m5nl")
+unit_scene = ExtResource("2_sil6h")
+shotgunner_scene = ExtResource("3_dq1k6")
+flamethrower_scene = ExtResource("4_mo6s2")
+
+[node name="UnitSpawner" type="MultiplayerSpawner" parent="." unique_id=1599946221]
+_spawnable_scenes = PackedStringArray("uid://bdto4y1p1rd7g", "uid://d0i07dqnaho78", "uid://bxlboki1f283k")
+spawn_path = NodePath("..")
+
+[node name="IncomeController" parent="." unique_id=1112934189 instance=ExtResource("3_kqu1o")]
+
+[node name="PlayerUI" parent="." unique_id=1850710156 instance=ExtResource("4_3cjdv")]
+
+[node name="ItemController" parent="." unique_id=974581823 instance=ExtResource("5_0i814")]
+
+[node name="MovementController" parent="." unique_id=1649708536 instance=ExtResource("6_bq7ir")]
+
+[node name="UnitProductionController" parent="." unique_id=1291934281 instance=ExtResource("7_kqu1o")]

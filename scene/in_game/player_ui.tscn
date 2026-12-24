@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://u5r320eqjgmu"]
+
+[ext_resource type="Script" uid="uid://cftxfthojsvxq" path="res://scripts/UI/playerUI.gd" id="1_hpojl"]
+
+[node name="PlayerUI" type="CanvasLayer" unique_id=1850710156]
+script = ExtResource("1_hpojl")
+
+[node name="Credits" type="Label" parent="." unique_id=1414450788]
+offset_left = 986.0
+offset_top = 1.0
+offset_right = 1144.0
+offset_bottom = 49.0
+
+[node name="Control" type="Control" parent="." unique_id=599377190]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="PanelContainer" type="PanelContainer" parent="Control" unique_id=240334734]
+layout_mode = 0
+offset_top = 500.0
+offset_right = 144.0
+offset_bottom = 615.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/PanelContainer" unique_id=1614560652]
+layout_mode = 2
+
+[node name="InfantryButton" type="Button" parent="Control/PanelContainer/HBoxContainer" unique_id=1135892008]
+layout_mode = 2
+text = "Rifleman"
+
+[node name="HeavyButton" type="Button" parent="Control/PanelContainer/HBoxContainer" unique_id=641200486]
+layout_mode = 2
+text = "Shotgunner"
+
+[node name="ScoutButton" type="Button" parent="Control/PanelContainer/HBoxContainer" unique_id=1651414319]
+layout_mode = 2
+text = "Flamethrower"
+
+[node name="UnitCount" type="Label" parent="." unique_id=440291579]
+offset_left = 800.0
+offset_top = 1.0
+offset_right = 947.0
+offset_bottom = 55.0
+
+[connection signal="pressed" from="Control/PanelContainer/HBoxContainer/InfantryButton" to="." method="_on_infantry_button_pressed"]
+[connection signal="pressed" from="Control/PanelContainer/HBoxContainer/HeavyButton" to="." method="_on_heavy_button_pressed"]
+[connection signal="pressed" from="Control/PanelContainer/HBoxContainer/ScoutButton" to="." method="_on_scout_button_pressed"]

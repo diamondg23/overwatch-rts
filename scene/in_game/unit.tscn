@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://danjixqdxboc6"]
+
+[ext_resource type="Script" uid="uid://dmxv0nq0w1145" path="res://scripts/unit/unit.gd" id="1_i1yxf"]
+[ext_resource type="Texture2D" uid="uid://bu212r4oo56i0" path="res://images/soldado_clr.png" id="2_i1yxf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l8v2e"]
+size = Vector2(28, 42)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_5s1h1"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath("ProgressBar:value")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+properties/2/path = NodePath(".:is_invulnerable")
+properties/2/spawn = true
+properties/2/replication_mode = 1
+properties/3/path = NodePath(".:health")
+properties/3/spawn = true
+properties/3/replication_mode = 1
+
+[node name="Area2D" type="Area2D" unique_id=1358576650]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_i1yxf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1455383138]
+position = Vector2(2, 0)
+shape = SubResource("RectangleShape2D_l8v2e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1649347829]
+texture_filter = 1
+scale = Vector2(2, 2)
+texture = ExtResource("2_i1yxf")
+hframes = 4
+vframes = 24
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1008049001]
+offset_right = 4.0
+offset_bottom = 27.0
+step = 0.0
+value = 100.0
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=112427956]
+replication_config = SubResource("SceneReplicationConfig_5s1h1")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

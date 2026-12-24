@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://csovv6mm71ebh"]
+
+[ext_resource type="Script" uid="uid://gbongswpwrob" path="res://scripts/item/ItemData.gd" id="1_tw7qo"]
+
+[resource]
+script = ExtResource("1_tw7qo")
+display_name = "fireGrenade"
+cost = 75
+use_range = 200.0
+description = "throw fire onto the ground"
+effect_radius_tiles = 4
+duration_seconds = 8.0
+damage_per_tick = 5
+damage_interval = 0.5
+metadata/_custom_type_script = "uid://gbongswpwrob"

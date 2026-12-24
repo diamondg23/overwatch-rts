@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://jvxint5tsvmy"]
+
+[ext_resource type="Script" uid="uid://ddcyjr4leap2d" path="res://scripts/world/GridManager.gd" id="1_88c0w"]
+[ext_resource type="Script" uid="uid://ckte8smji35k3" path="res://scripts/movement/path_finding_service.gd" id="2_j0bxf"]
+[ext_resource type="Script" uid="uid://deowe4gu6wg54" path="res://scripts/movement/MovementTrafficManager.gd" id="3_1m034"]
+[ext_resource type="Script" uid="uid://dn6whxpx07qbp" path="res://scripts/movement/destination_finder.gd" id="4_b3ce1"]
+
+[node name="Grid Manager" type="Node2D" unique_id=2015700908]
+script = ExtResource("1_88c0w")
+
+[node name="PathFindingService" type="Node" parent="." unique_id=452244294]
+script = ExtResource("2_j0bxf")
+
+[node name="MovementTrafficManager" type="Node" parent="." unique_id=463790573]
+script = ExtResource("3_1m034")
+
+[node name="DestinationFinder" type="Node" parent="." unique_id=1630111665]
+script = ExtResource("4_b3ce1")

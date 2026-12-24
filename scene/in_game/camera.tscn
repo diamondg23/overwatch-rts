@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://d3srhdld5q1jc"]
+
+[node name="CameraController" type="Camera2D" unique_id=397144271]

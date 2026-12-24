@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://q2ijgtlb7nb5"]
+
+[ext_resource type="Script" uid="uid://c12mqokexltcl" path="res://scripts/unit/bullet.gd" id="1_xhvfu"]
+[ext_resource type="Texture2D" uid="uid://dbibudf2y6uwx" path="res://images/bcd6400f-b6dc-473c-962e-48e144ac8027.png" id="2_fyien"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l8v2e"]
+size = Vector2(25, 43)
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_xw300"]
+properties/0/path = NodePath(".:position")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+
+[node name="Bullet" type="Area2D" unique_id=732176701]
+scale = Vector2(0.2, 0.2)
+script = ExtResource("1_xhvfu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=808893332]
+position = Vector2(-0.5, 1.5)
+shape = SubResource("RectangleShape2D_l8v2e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1394879153]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_fyien")
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=543401194]
+replication_config = SubResource("SceneReplicationConfig_xw300")
+visibility_update_mode = 2

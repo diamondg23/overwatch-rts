@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://de2dupnpmtty4"]
+
+[ext_resource type="Script" uid="uid://strefocvxs4a" path="res://scripts/test/sprite_sheet_preview.gd" id="1_5dodq"]
+[ext_resource type="Texture2D" uid="uid://bu212r4oo56i0" path="res://images/soldado_clr.png" id="2_la22q"]
+
+[node name="SpriteSheetPreview" type="Node2D" unique_id=1989862372]
+script = ExtResource("1_5dodq")
+
+[node name="PreviewSprite" type="Sprite2D" parent="." unique_id=1897585078]
+texture = ExtResource("2_la22q")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2020557394]
+
+[node name="Instructions" type="Label" parent="CanvasLayer" unique_id=1486814178]
+offset_right = 40.0
+offset_bottom = 23.0

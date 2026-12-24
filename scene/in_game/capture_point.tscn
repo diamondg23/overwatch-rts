@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://dgkytonptbj5j"]
+
+[ext_resource type="Script" uid="uid://bhhn8citoccbf" path="res://scripts/world/capture_point.gd" id="1_3in54"]
+[ext_resource type="Texture2D" uid="uid://csj5jfobmxlxb" path="res://images/8_SWCWarpnodeGraphic_SWCWarpnodeGraphic.png" id="2_1bdq7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3in54"]
+radius = 28.071337
+
+[sub_resource type="SceneReplicationConfig" id="SceneReplicationConfig_1bdq7"]
+properties/0/path = NodePath(".:owner_team_id")
+properties/0/spawn = true
+properties/0/replication_mode = 1
+properties/1/path = NodePath(".:owner_player_id")
+properties/1/spawn = true
+properties/1/replication_mode = 1
+
+[node name="CapturePoint" type="Node2D" unique_id=1978995177]
+script = ExtResource("1_3in54")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=1429079768]
+texture = ExtResource("2_1bdq7")
+
+[node name="CaptureArea" type="Area2D" parent="." unique_id=403712242]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CaptureArea" unique_id=599658036]
+shape = SubResource("CircleShape2D_3in54")
+
+[node name="CaptureProgress" type="ProgressBar" parent="." unique_id=160050064]
+offset_right = 4.0
+offset_bottom = 27.0
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=713272476]
+
+[node name="Marker2D3" type="Marker2D" parent="SpawnPoints" unique_id=45306596]
+position = Vector2(45, 31)
+
+[node name="Marker2D2" type="Marker2D" parent="SpawnPoints" unique_id=1892630920]
+position = Vector2(45, 3)
+
+[node name="Marker2D" type="Marker2D" parent="SpawnPoints" unique_id=1423387]
+position = Vector2(45, -27)
+
+[node name="Marker2D4" type="Marker2D" parent="SpawnPoints" unique_id=498530004]
+position = Vector2(-45, -27)
+
+[node name="Marker2D5" type="Marker2D" parent="SpawnPoints" unique_id=1835793126]
+position = Vector2(-45, 3)
+
+[node name="Marker2D6" type="Marker2D" parent="SpawnPoints" unique_id=1688299450]
+position = Vector2(-45, 31)
+
+[node name="MultiplayerSynchronizer" type="MultiplayerSynchronizer" parent="." unique_id=243488597]
+replication_config = SubResource("SceneReplicationConfig_1bdq7")

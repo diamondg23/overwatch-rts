@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dtv7bcrk2smd0"]
+
+[ext_resource type="Script" uid="uid://c2jb3aly42adx" path="res://scripts/troop_manager.gd" id="1_yh77v"]
+[ext_resource type="PackedScene" uid="uid://danjixqdxboc6" path="res://scene/unit.tscn" id="2_ew8fv"]
+[ext_resource type="PackedScene" uid="uid://bn8di3yf14u1p" path="res://scene/income_controller.tscn" id="3_5q1mr"]
+[ext_resource type="PackedScene" uid="uid://u5r320eqjgmu" path="res://scene/player_ui.tscn" id="4_qjssg"]
+[ext_resource type="PackedScene" uid="uid://bo578qu4oww1p" path="res://scene/item controller.tscn" id="5_v40p3"]
+
+[node name="TroopController" type="Node2D" unique_id=1569372498]
+script = ExtResource("1_yh77v")
+unit_scene = ExtResource("2_ew8fv")
+
+[node name="UnitSpawner" type="MultiplayerSpawner" parent="." unique_id=1599946221]
+_spawnable_scenes = PackedStringArray("uid://danjixqdxboc6")
+spawn_path = NodePath("..")
+
+[node name="IncomeController" parent="." unique_id=1112934189 instance=ExtResource("3_5q1mr")]
+
+[node name="PlayerUI" parent="." unique_id=1850710156 instance=ExtResource("4_qjssg")]
+
+[node name="ItemController" parent="." unique_id=974581823 instance=ExtResource("5_v40p3")]

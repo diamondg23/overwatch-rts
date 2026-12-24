@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cagvim5e4bs1q"]
+
+[ext_resource type="Script" uid="uid://b0i8c660xwjv3" path="res://scripts/item/fire_controller.gd" id="1_62dni"]
+
+[node name="FireController" type="Node2D" unique_id=165893880]
+script = ExtResource("1_62dni")

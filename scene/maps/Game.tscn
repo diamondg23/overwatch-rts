@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://c7txqduamx50n"]
+
+[ext_resource type="PackedScene" uid="uid://d3srhdld5q1jc" path="res://scene/in_game/camera.tscn" id="1_v1ckf"]
+[ext_resource type="Script" uid="uid://blh8qi3kfpjmg" path="res://scripts/core/game.gd" id="1_xvott"]
+[ext_resource type="Script" uid="uid://2j3f80m6i5tw" path="res://scripts/camera/CameraController.gd" id="2_33j50"]
+[ext_resource type="PackedScene" uid="uid://jvxint5tsvmy" path="res://scene/in_game/grid_manager.tscn" id="3_v1ckf"]
+[ext_resource type="PackedScene" uid="uid://dfgfafyhcpsw4" path="res://scene/in_game/smoke_controller.tscn" id="6_ln1wi"]
+[ext_resource type="PackedScene" uid="uid://cagvim5e4bs1q" path="res://scene/in_game/fire_controller.tscn" id="7_mk1ba"]
+[ext_resource type="Script" uid="uid://c4f8dyxdmhdgi" path="res://scripts/world/fog_overlay.gd" id="10_ravhg"]
+[ext_resource type="Script" uid="uid://c1qy5c73shl56" path="res://scripts/unit/UnitManager.gd" id="11_7ive8"]
+[ext_resource type="Script" uid="uid://b1leqnq37186c" path="res://scripts/UI/GameOverUI.gd" id="12_24g0u"]
+[ext_resource type="PackedScene" uid="uid://d2p247hchvvcp" path="res://scene/in_game/victory_controller.tscn" id="12_evms6"]
+[ext_resource type="PackedScene" uid="uid://bsr0n27gp455k" path="res://scene/in_game/vision_controller.tscn" id="13_n7y8w"]
+[ext_resource type="Script" uid="uid://d1gbrx3vyfeb2" path="res://scripts/UI/menus/GameMenuUI.gd" id="13_v1ckf"]
+[ext_resource type="AudioStream" uid="uid://70ni8jf4pfus" path="res://audio/50_FMusic_FMusic.mp3" id="17_4gvd7"]
+
+[node name="Main" type="Node2D" unique_id=201558914]
+script = ExtResource("1_xvott")
+metadata/_edit_horizontal_guides_ = [684.0]
+
+[node name="CameraController" parent="." unique_id=397144271 instance=ExtResource("1_v1ckf")]
+zoom = Vector2(2, 2)
+script = ExtResource("2_33j50")
+
+[node name="Grid Manager" parent="." unique_id=1208964207 instance=ExtResource("3_v1ckf")]
+
+[node name="MapContainer" type="Node2D" parent="." unique_id=2131086101]
+
+[node name="SmokeController" parent="." unique_id=1668438438 instance=ExtResource("6_ln1wi")]
+
+[node name="FireController" parent="." unique_id=165893880 instance=ExtResource("7_mk1ba")]
+
+[node name="FogOverlay" type="Node2D" parent="." unique_id=85105477]
+script = ExtResource("10_ravhg")
+
+[node name="Unit Manager" type="Node" parent="." unique_id=486652978]
+script = ExtResource("11_7ive8")
+
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="Unit Manager" unique_id=2136423501]
+_spawnable_scenes = PackedStringArray("uid://q2ijgtlb7nb5")
+spawn_path = NodePath("..")
+
+[node name="VictoryController" parent="Unit Manager" unique_id=363823928 instance=ExtResource("12_evms6")]
+
+[node name="VisionController" parent="." unique_id=1875109338 instance=ExtResource("13_n7y8w")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1977224965]
+stream = ExtResource("17_4gvd7")
+volume_db = -10.0
+autoplay = true
+parameters/looping = false
+
+[node name="GameOverUI" type="CanvasLayer" parent="." unique_id=1055740216]
+script = ExtResource("12_24g0u")
+
+[node name="GameOverPanel" type="Panel" parent="GameOverUI" unique_id=476365980]
+visible = false
+offset_left = 455.0
+offset_top = 70.0
+offset_right = 1017.0
+offset_bottom = 378.0
+
+[node name="ResultLabel" type="Label" parent="GameOverUI/GameOverPanel" unique_id=2137261444]
+layout_mode = 0
+offset_right = 561.0
+offset_bottom = 110.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MenuButton" type="Button" parent="GameOverUI/GameOverPanel" unique_id=303718591]
+layout_mode = 0
+offset_left = 2.0
+offset_top = 151.0
+offset_right = 558.0
+offset_bottom = 309.0
+text = "Menu"
+
+[node name="GameMenuUI" type="CanvasLayer" parent="." unique_id=71964972]
+script = ExtResource("13_v1ckf")

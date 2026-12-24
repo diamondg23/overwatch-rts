@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://s3ylqo0rv7g8"]
+
+[ext_resource type="Script" uid="uid://c02g2ppu71n0c" path="res://scripts/UI/menus/main_menu.gd" id="1_f28lg"]
+
+[node name="MainMenu" type="Control" unique_id=764340839]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_f28lg")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=485034748]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainVbox" type="VBoxContainer" parent="CenterContainer" unique_id=1297319837]
+custom_minimum_size = Vector2(400, 0)
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="GameTitle" type="Label" parent="CenterContainer/MainVbox" unique_id=199676812]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 38
+text = "OVERWATCH RTS"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HostButton" type="Button" parent="CenterContainer/MainVbox" unique_id=1940883627]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Host Game
+"
+
+[node name="JoinButton" type="Button" parent="CenterContainer/MainVbox" unique_id=447029740]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Join Game
+"
+
+[node name="AddressInput" type="LineEdit" parent="CenterContainer/MainVbox" unique_id=1975890480]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "Enter host IP address"
+max_length = 64
+
+[node name="ConnectionStatus" type="Label" parent="CenterContainer/MainVbox" unique_id=646111424]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="ExitButton" type="Button" parent="CenterContainer/MainVbox" unique_id=1436632967]
+custom_minimum_size = Vector2(0, 45)
+layout_mode = 2
+text = "Exit Game"

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bxlboki1f283k"]
+
+[ext_resource type="PackedScene" uid="uid://danjixqdxboc6" path="res://scene/in_game/unit.tscn" id="1_38qtw"]
+[ext_resource type="Script" uid="uid://ubqpfc4yvqso" path="res://scripts/unit/flamethrower.gd" id="2_586n6"]
+
+[node name="Area2D" unique_id=1358576650 instance=ExtResource("1_38qtw")]
+script = ExtResource("2_586n6")

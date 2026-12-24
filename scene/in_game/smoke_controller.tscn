@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dfgfafyhcpsw4"]
+
+[ext_resource type="Script" uid="uid://cho4a5ivxg05c" path="res://scripts/item/smoke_controller.gd" id="1_1dn0d"]
+
+[node name="SmokeController" type="Node2D" unique_id=1668438438]
+script = ExtResource("1_1dn0d")

@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://fyxrbtlmx6ar"]
+
+[ext_resource type="Script" uid="uid://c82xaj1wpsq2t" path="res://scripts/UI/menus/lobby.gd" id="1_uxvnl"]
+
+[node name="Lobby" type="Control" unique_id=2047244687]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_uxvnl")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=990705480]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="MainVbox" type="VBoxContainer" parent="MarginContainer" unique_id=239924989]
+layout_mode = 2
+
+[node name="Header" type="HBoxContainer" parent="MarginContainer/MainVbox" unique_id=57549208]
+custom_minimum_size = Vector2(0, 55)
+layout_mode = 2
+
+[node name="LobbyTitle" type="Label" parent="MarginContainer/MainVbox/Header" unique_id=1570548544]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PlayerCount" type="Label" parent="MarginContainer/MainVbox/Header" unique_id=890901183]
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="MainContent" type="HBoxContainer" parent="MarginContainer/MainVbox" unique_id=2144967232]
+layout_mode = 2
+
+[node name="PlayerPanel" type="PanelContainer" parent="MarginContainer/MainVbox/MainContent" unique_id=920569417]
+custom_minimum_size = Vector2(260, 0)
+layout_mode = 2
+
+[node name="PlayerList" type="VBoxContainer" parent="MarginContainer/MainVbox/MainContent/PlayerPanel" unique_id=1742027379]
+layout_mode = 2
+
+[node name="ChatPanel" type="PanelContainer" parent="MarginContainer/MainVbox/MainContent" unique_id=2055109583]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ChatVbox" type="VBoxContainer" parent="MarginContainer/MainVbox/MainContent/ChatPanel" unique_id=469455175]
+layout_mode = 2
+
+[node name="ChatMessages" type="RichTextLabel" parent="MarginContainer/MainVbox/MainContent/ChatPanel/ChatVbox" unique_id=1102549423]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ChatTitle" type="Label" parent="MarginContainer/MainVbox/MainContent/ChatPanel/ChatVbox" unique_id=717792606]
+layout_mode = 2
+
+[node name="ChatInputRow" type="HBoxContainer" parent="MarginContainer/MainVbox/MainContent/ChatPanel/ChatVbox" unique_id=2016640626]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="ChatInput" type="LineEdit" parent="MarginContainer/MainVbox/MainContent/ChatPanel/ChatVbox/ChatInputRow" unique_id=261503511]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SendButton" type="Button" parent="MarginContainer/MainVbox/MainContent/ChatPanel/ChatVbox/ChatInputRow" unique_id=1866707718]
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+
+[node name="BottomBar" type="HBoxContainer" parent="MarginContainer/MainVbox" unique_id=29700810]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="ReadyButton" type="Button" parent="MarginContainer/MainVbox/BottomBar" unique_id=870777482]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Ready"
+
+[node name="LeaveButton" type="Button" parent="MarginContainer/MainVbox/BottomBar" unique_id=439372468]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Leave"
+
+[node name="Team1Button" type="Button" parent="MarginContainer/MainVbox/BottomBar" unique_id=236787274]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Team1"
+
+[node name="Team2Button" type="Button" parent="MarginContainer/MainVbox/BottomBar" unique_id=1951397621]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Team2"
+
+[node name="StartButton" type="Button" parent="MarginContainer/MainVbox/BottomBar" unique_id=270730960]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 3

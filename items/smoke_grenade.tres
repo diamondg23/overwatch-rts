@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://txp8vfb6rg51"]
+
+[ext_resource type="Script" uid="uid://gbongswpwrob" path="res://scripts/item/ItemData.gd" id="1_tpryq"]
+
+[resource]
+script = ExtResource("1_tpryq")
+display_name = "smokeGrenade"
+cost = 50
+use_range = 200.0
+description = "Soldier can throw a smoke grenade onto a tile "
+effect_radius_tiles = 5
+duration_seconds = 10.0
+metadata/_custom_type_script = "uid://gbongswpwrob"

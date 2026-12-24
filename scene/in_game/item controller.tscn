@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bo578qu4oww1p"]
+
+[ext_resource type="Script" uid="uid://cy2wcx2f8gt8d" path="res://scripts/item/item_controller.gd" id="1_xmp6q"]
+
+[node name="ItemController" type="Node2D" unique_id=974581823]
+script = ExtResource("1_xmp6q")

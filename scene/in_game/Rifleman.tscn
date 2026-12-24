@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bdto4y1p1rd7g"]
+
+[ext_resource type="PackedScene" uid="uid://danjixqdxboc6" path="res://scene/in_game/unit.tscn" id="1_712iq"]
+[ext_resource type="Script" uid="uid://cfye4ctt5dp6a" path="res://scripts/unit/rifleman.gd" id="2_22qm1"]
+
+[node name="Area2D" unique_id=1358576650 instance=ExtResource("1_712iq")]
+script = ExtResource("2_22qm1")

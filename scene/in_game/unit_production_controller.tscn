@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b50hunwnjh5e6"]
+
+[ext_resource type="Script" uid="uid://buwbiub5uk3w1" path="res://scripts/player/unit_production_controller.gd" id="1_sm8y3"]
+
+[node name="UnitProductionController" type="Node2D" unique_id=1291934281]
+script = ExtResource("1_sm8y3")
